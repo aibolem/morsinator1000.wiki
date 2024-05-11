@@ -15,6 +15,7 @@ This is a simple static site that can take "Ёn_gli_sch" or whole Translit of wo
 
 https://aibolem.github.io/morsinator1000/
 
+![image](https://github.com/aibolem/morsinator1000/assets/102619282/32bf9b45-106e-4cad-9083-a7ac53496738)
 
 
 
